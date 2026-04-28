@@ -7,7 +7,7 @@ import FRIENDS from '../data/friends.json'
     <p class="about-me-card-title-normal">Links</p>
     <div class="about-me-friends-title">
       <p class="about-me-card-text-big about-me-card-text-color">我的好友们</p>
-      <router-link to="/other-page/friends/">
+      <router-link to="/more/friends">
         <icon name="game-icons:three-friends"/>
         所有好友
       </router-link>

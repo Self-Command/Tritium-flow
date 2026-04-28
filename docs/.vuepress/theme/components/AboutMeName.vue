@@ -5,8 +5,8 @@
 <template>
   <div class="about-me-name">
     <p>你好，很高兴认识你！👋</p>
-    <p class="about-me-card-text-big">你可以叫我 花落晓斩神 .</p>
-    <p>代码赋予我生命 网络给予我灵魂</p>
+    <p class="about-me-card-text-big">你可以叫我 Self_Command .</p>
+    <p>正心修身 克己复礼</p>
   </div>
 </template>
 

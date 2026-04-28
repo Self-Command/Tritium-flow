@@ -41,7 +41,6 @@ const technology = ref([
   { type: 'Java', icon: 'vscode-icons:file-type-java' },
   { type: 'C/C++', icon: 'vscode-icons:file-type-cpp2' },
   { type: 'Spring', icon: 'devicon:spring' },
-  { type: 'Python', icon: 'material-icon-theme:python' },
   { type: 'MySQL', icon: 'devicon:mysql-wordmark' },
   { type: 'Django', icon: 'material-icon-theme:django' }
 
@@ -50,13 +49,13 @@ const technology = ref([
 // 工具
 const tools = ref([
   { type: 'WebStorm', icon: 'devicon:webstorm' },
+   { type: 'IDEA', icon: 'logos:intellij-idea' },
+  { type: 'Pycharm', icon: 'logos:pycharm' },
   { type: 'VSCode', icon: 'vscode-icons:file-type-vscode' },
   { type: 'Android Studio', icon: 'devicon:androidstudio' },
   { type: 'Pnpm', icon: 'vscode-icons:file-type-light-pnpm' },
   { type: 'Npm', icon: 'logos:npm' },
   { type: 'Vite', icon: 'devicon:vitejs' },
-  { type: 'IDEA', icon: 'logos:intellij-idea' },
-  { type: 'Pycharm', icon: 'logos:pycharm' },
   { type: 'Github', icon: 'skill-icons:github-dark' },
   { type: 'Kali', icon: 'skill-icons:kali-light' },
   { type: 'CentOS', icon: 'devicon:centos' },

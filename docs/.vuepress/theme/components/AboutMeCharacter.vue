@@ -41,7 +41,7 @@
   transition: transform 1s;
   width: fit-content;
   min-height: 110px;
-  background-image: url("https://www.16personalities.com/static/images/personality-types/avatars/email/large/ENTP_male.png?v=1");
+  background-image: url("/images/illustrations/mbti/entp-male.png");
   background-position: right bottom;
   background-size: contain;
   background-repeat: no-repeat;

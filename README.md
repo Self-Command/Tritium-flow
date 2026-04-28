@@ -11,6 +11,10 @@ pnpm i
 ## Usage
 
 ```sh
+# build CMS admin
+pnpm cms:build
+# start CMS server
+pnpm cms:start
 # start dev server
 pnpm docs:dev
 # build for production
@@ -25,3 +29,4 @@ pnpm vp-update
 
 - [vuepress](https://vuepress.vuejs.org/)
 - [vuepress-theme-plume](https://theme-plume.vuejs.press/)
+- [cms/README.md](./cms/README.md)

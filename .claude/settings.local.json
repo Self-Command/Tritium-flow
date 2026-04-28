@@ -1,0 +1,24 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pnpm install *)",
+      "Bash(pnpm cms:build *)",
+      "WebFetch(domain:theme-plume.vuejs.press)",
+      "Bash(npm run *)",
+      "Bash(pnpm cms:dev:server *)",
+      "WebFetch(domain:plume.pengzhanbo.cn)",
+      "Bash(pnpm build *)",
+      "Bash(curl -s http://localhost:4100/cms/api/config/navbar/raw -H \"Cookie: plume-cms-session=test\")",
+      "Bash(curl -s http://localhost:4100/cms/api/config/navbar/raw -H \"Cookie: plume-cms-token=test-token\")",
+      "Bash(curl *)",
+      "Bash(node index.mjs)",
+      "Bash(node --check index.mjs)",
+      "Bash(pnpm cms:start)",
+      "Bash(taskkill /F /IM node.exe)",
+      "Bash(node cms/server/index.mjs)",
+      "Bash(pkill *)",
+      "Bash(taskkill //F //IM node.exe)",
+      "Bash(git add *)"
+    ]
+  }
+}

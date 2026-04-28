@@ -1,0 +1,14 @@
+{
+  "basePath": "/cms",
+  "siteBasePath": "/",
+  "docsRoot": "docs",
+  "managedConfigDir": "docs/.cms/config",
+  "allowedContentRoots": [
+    "notes",
+    "preview",
+    "more"
+  ],
+  "uploadFolderName": "_attachments",
+  "buildCommand": "pnpm docs:build",
+  "afterBuildCommand": ""
+}

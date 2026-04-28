@@ -1,17 +1,14 @@
 :root {
   /** 主题颜色 */
 
-
-
   /* --vp-c-brand-1: #5086a1;
   --vp-c-brand-2: #6aa1b7;
-  --vp-c-brand-3: #8cccd5;
-  --vp-c-brand-soft: rgba(131, 208, 218, 0.314); */
-  --vp-c-brand-1: #FF80C0;  /* 主色 HSL(330°, 100%, 75%)  */
-  --vp-c-brand-2: #FFA1D6;  /* 次色 HSL(330°, 100%, 85%)  */
-  --vp-c-brand-3: #FFC4E8;  /* 高亮 HSL(330°, 100%, 93%)  */
-  --vp-c-brand-soft: rgba(255, 161, 214, 0.25); /* 透明度优化 */
-
+  --vp-c-brand-3: #8cccd5; */
+  /* --vp-c-brand-soft: rgba(131, 208, 218, 0.314); */
+  --vp-c-brand-1: #FF80C0;
+  --vp-c-brand-2: #FFA1D6;
+  --vp-c-brand-3: #FFC4E8;
+  --vp-c-brand-soft: rgba(255, 161, 214, 0.25);
 
   /** 背景颜色 */
 
@@ -24,12 +21,9 @@
 
   /** 文本颜色 */
 
-
   /* --vp-c-text-1: rgba(60, 60, 67);
   --vp-c-text-2: rgba(60, 60, 67, 0.78);
   --vp-c-text-3: rgba(60, 60, 67, 0.56); */
-  
-
 }
 
 /** 深色模式 */
@@ -54,4 +48,3 @@
   --vp-c-text-3: rgba(235, 235, 245, 0.38);
   */
 }
-

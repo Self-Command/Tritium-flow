@@ -1,0 +1,569 @@
+{
+  "strategy": "merge",
+  "routes": {
+    "/preview/": [
+      {
+        "text": "preview",
+        "collapsed": false,
+        "items": [
+          {
+            "text": "blog",
+            "link": "/preview/"
+          },
+          {
+            "text": "opencode配置教程",
+            "link": "/preview/opencode配置教程.md"
+          },
+          {
+            "text": "t",
+            "link": "/preview/test.md"
+          }
+        ]
+      }
+    ],
+    "/notes/": [
+      {
+        "text": "notes",
+        "collapsed": false,
+        "items": [
+          {
+            "text": "知识地图",
+            "link": "/notes/"
+          },
+          {
+            "text": "第二大脑方法",
+            "collapsed": false,
+            "items": [
+              {
+                "text": "第二大脑方法",
+                "link": "/notes/00.第二大脑方法/"
+              },
+              {
+                "text": "设计理论",
+                "collapsed": false,
+                "items": [
+                  {
+                    "text": "设计理论",
+                    "link": "/notes/00.第二大脑方法/01.设计理论/"
+                  }
+                ]
+              },
+              {
+                "text": "工作流设计",
+                "collapsed": false,
+                "items": [
+                  {
+                    "text": "工作流设计",
+                    "link": "/notes/00.第二大脑方法/02.工作流设计/"
+                  }
+                ]
+              },
+              {
+                "text": "资料标准",
+                "collapsed": false,
+                "items": [
+                  {
+                    "text": "资料标准",
+                    "link": "/notes/00.第二大脑方法/03.资料标准/"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "text": "AI-第二大脑",
+            "collapsed": false,
+            "items": [
+              {
+                "text": "AI 第二大脑",
+                "link": "/notes/10.AI-第二大脑/"
+              },
+              {
+                "text": "研究地图",
+                "collapsed": false,
+                "items": [
+                  {
+                    "text": "研究地图",
+                    "link": "/notes/10.AI-第二大脑/01.研究地图/"
+                  }
+                ]
+              },
+              {
+                "text": "模型与架构",
+                "collapsed": false,
+                "items": [
+                  {
+                    "text": "模型与架构",
+                    "link": "/notes/10.AI-第二大脑/02.模型与架构/"
+                  }
+                ]
+              },
+              {
+                "text": "训练与对齐",
+                "collapsed": false,
+                "items": [
+                  {
+                    "text": "训练与对齐",
+                    "link": "/notes/10.AI-第二大脑/03.训练与对齐/"
+                  }
+                ]
+              },
+              {
+                "text": "检索与Agent",
+                "collapsed": false,
+                "items": [
+                  {
+                    "text": "检索与 Agent",
+                    "link": "/notes/10.AI-第二大脑/04.检索与Agent/"
+                  }
+                ]
+              },
+              {
+                "text": "论文索引",
+                "collapsed": false,
+                "items": [
+                  {
+                    "text": "论文索引",
+                    "link": "/notes/10.AI-第二大脑/05.论文索引/"
+                  }
+                ]
+              },
+              {
+                "text": "企业与实验室",
+                "collapsed": false,
+                "items": [
+                  {
+                    "text": "企业与实验室",
+                    "link": "/notes/10.AI-第二大脑/06.企业与实验室/"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "text": "学习与方法",
+            "collapsed": false,
+            "items": [
+              {
+                "text": "学习与方法",
+                "link": "/notes/20.学习与方法/"
+              },
+              {
+                "text": "我的课程",
+                "collapsed": false,
+                "items": [
+                  {
+                    "text": "我的课程",
+                    "link": "/notes/20.学习与方法/01.我的课程/"
+                  },
+                  {
+                    "text": "高等数学",
+                    "collapsed": false,
+                    "items": [
+                      {
+                        "text": "高等数学",
+                        "link": "/notes/20.学习与方法/01.我的课程/01.高等数学/"
+                      },
+                      {
+                        "text": "知识地图",
+                        "collapsed": false,
+                        "items": [
+                          {
+                            "text": "知识地图",
+                            "link": "/notes/20.学习与方法/01.我的课程/01.高等数学/01.知识地图/"
+                          }
+                        ]
+                      },
+                      {
+                        "text": "公式与模板",
+                        "collapsed": false,
+                        "items": [
+                          {
+                            "text": "公式与模板",
+                            "link": "/notes/20.学习与方法/01.我的课程/01.高等数学/02.公式与模板/"
+                          }
+                        ]
+                      },
+                      {
+                        "text": "题型与错因",
+                        "collapsed": false,
+                        "items": [
+                          {
+                            "text": "题型与错因",
+                            "link": "/notes/20.学习与方法/01.我的课程/01.高等数学/03.题型与错因/"
+                          }
+                        ]
+                      },
+                      {
+                        "text": "复习与回顾",
+                        "collapsed": false,
+                        "items": [
+                          {
+                            "text": "复习与回顾",
+                            "link": "/notes/20.学习与方法/01.我的课程/01.高等数学/04.复习与回顾/"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "text": "大学英语",
+                    "collapsed": false,
+                    "items": [
+                      {
+                        "text": "大学英语",
+                        "link": "/notes/20.学习与方法/01.我的课程/02.大学英语/"
+                      },
+                      {
+                        "text": "知识地图",
+                        "collapsed": false,
+                        "items": [
+                          {
+                            "text": "知识地图",
+                            "link": "/notes/20.学习与方法/01.我的课程/02.大学英语/01.知识地图/"
+                          }
+                        ]
+                      },
+                      {
+                        "text": "词汇与表达",
+                        "collapsed": false,
+                        "items": [
+                          {
+                            "text": "代词",
+                            "link": "/notes/20.学习与方法/01.我的课程/02.大学英语/02.词汇与表达/代词 Pronoun.md"
+                          },
+                          {
+                            "text": "动词",
+                            "link": "/notes/20.学习与方法/01.我的课程/02.大学英语/02.词汇与表达/动词 Verb.md"
+                          },
+                          {
+                            "text": "副词",
+                            "link": "/notes/20.学习与方法/01.我的课程/02.大学英语/02.词汇与表达/副词 Adverb.md"
+                          },
+                          {
+                            "text": "感叹词",
+                            "link": "/notes/20.学习与方法/01.我的课程/02.大学英语/02.词汇与表达/感叹词 Interjection.md"
+                          },
+                          {
+                            "text": "冠词",
+                            "link": "/notes/20.学习与方法/01.我的课程/02.大学英语/02.词汇与表达/冠词 Article.md"
+                          },
+                          {
+                            "text": "介词",
+                            "link": "/notes/20.学习与方法/01.我的课程/02.大学英语/02.词汇与表达/介词 Preposition.md"
+                          },
+                          {
+                            "text": "连词",
+                            "link": "/notes/20.学习与方法/01.我的课程/02.大学英语/02.词汇与表达/连词 Conjunction.md"
+                          },
+                          {
+                            "text": "名词",
+                            "link": "/notes/20.学习与方法/01.我的课程/02.大学英语/02.词汇与表达/名词 Noun.md"
+                          },
+                          {
+                            "text": "形容词",
+                            "link": "/notes/20.学习与方法/01.我的课程/02.大学英语/02.词汇与表达/形容词 Adjective.md"
+                          },
+                          {
+                            "text": "总结速查表",
+                            "link": "/notes/20.学习与方法/01.我的课程/02.大学英语/02.词汇与表达/总结速查表.md"
+                          },
+                          {
+                            "text": "READEME",
+                            "link": "/notes/20.学习与方法/01.我的课程/02.大学英语/02.词汇与表达/READEME.md"
+                          }
+                        ]
+                      },
+                      {
+                        "text": "语法与成分",
+                        "collapsed": false,
+                        "items": [
+                          {
+                            "text": "语法与成分",
+                            "link": "/notes/20.学习与方法/01.我的课程/02.大学英语/03.语法与成分/"
+                          },
+                          {
+                            "text": "从句系统",
+                            "link": "/notes/20.学习与方法/01.我的课程/02.大学英语/03.语法与成分/从句系统.md"
+                          },
+                          {
+                            "text": "倒装句",
+                            "link": "/notes/20.学习与方法/01.我的课程/02.大学英语/03.语法与成分/倒装句.md"
+                          },
+                          {
+                            "text": "非谓语动词",
+                            "link": "/notes/20.学习与方法/01.我的课程/02.大学英语/03.语法与成分/非谓语动词.md"
+                          },
+                          {
+                            "text": "句子的基本结构与七大成分",
+                            "link": "/notes/20.学习与方法/01.我的课程/02.大学英语/03.语法与成分/句子的基本结构与七大成分.md"
+                          },
+                          {
+                            "text": "强调句",
+                            "link": "/notes/20.学习与方法/01.我的课程/02.大学英语/03.语法与成分/强调句.md"
+                          },
+                          {
+                            "text": "三大句子种类",
+                            "link": "/notes/20.学习与方法/01.我的课程/02.大学英语/03.语法与成分/三大句子种类.md"
+                          },
+                          {
+                            "text": "省略句",
+                            "link": "/notes/20.学习与方法/01.我的课程/02.大学英语/03.语法与成分/省略句.md"
+                          },
+                          {
+                            "text": "条件句与虚拟语气",
+                            "link": "/notes/20.学习与方法/01.我的课程/02.大学英语/03.语法与成分/条件句与虚拟语气.md"
+                          },
+                          {
+                            "text": "五种基本句型",
+                            "link": "/notes/20.学习与方法/01.我的课程/02.大学英语/03.语法与成分/五种基本句型.md"
+                          },
+                          {
+                            "text": "语法总结速查表",
+                            "link": "/notes/20.学习与方法/01.我的课程/02.大学英语/03.语法与成分/语法总结速查表.md"
+                          },
+                          {
+                            "text": "主谓一致",
+                            "link": "/notes/20.学习与方法/01.我的课程/02.大学英语/03.语法与成分/主谓一致.md"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "text": "学习系统",
+                "collapsed": false,
+                "items": [
+                  {
+                    "text": "学习系统",
+                    "link": "/notes/20.学习与方法/02.学习系统/"
+                  },
+                  {
+                    "text": "学习方法",
+                    "collapsed": false,
+                    "items": [
+                      {
+                        "text": "学习方法",
+                        "link": "/notes/20.学习与方法/02.学习系统/01.学习方法/"
+                      }
+                    ]
+                  },
+                  {
+                    "text": "任务管理",
+                    "collapsed": false,
+                    "items": [
+                      {
+                        "text": "任务管理",
+                        "link": "/notes/20.学习与方法/02.学习系统/02.任务管理/"
+                      }
+                    ]
+                  },
+                  {
+                    "text": "时间管理",
+                    "collapsed": false,
+                    "items": [
+                      {
+                        "text": "时间管理",
+                        "link": "/notes/20.学习与方法/02.学习系统/03.时间管理/"
+                      }
+                    ]
+                  },
+                  {
+                    "text": "阅读与笔记",
+                    "collapsed": false,
+                    "items": [
+                      {
+                        "text": "阅读与笔记",
+                        "link": "/notes/20.学习与方法/02.学习系统/04.阅读与笔记/"
+                      }
+                    ]
+                  },
+                  {
+                    "text": "目标与复盘",
+                    "collapsed": false,
+                    "items": [
+                      {
+                        "text": "目标与复盘",
+                        "link": "/notes/20.学习与方法/02.学习系统/05.目标与复盘/"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "text": "生活",
+            "collapsed": false,
+            "items": [
+              {
+                "text": "生活",
+                "link": "/notes/30.生活/"
+              },
+              {
+                "text": "生活管理",
+                "collapsed": false,
+                "items": [
+                  {
+                    "text": "生活管理",
+                    "link": "/notes/30.生活/01.生活管理/"
+                  },
+                  {
+                    "text": "日常系统",
+                    "collapsed": false,
+                    "items": [
+                      {
+                        "text": "日常系统",
+                        "link": "/notes/30.生活/01.生活管理/01.日常系统/"
+                      }
+                    ]
+                  },
+                  {
+                    "text": "健康与作息",
+                    "collapsed": false,
+                    "items": [
+                      {
+                        "text": "健康与作息",
+                        "link": "/notes/30.生活/01.生活管理/02.健康与作息/"
+                      }
+                    ]
+                  },
+                  {
+                    "text": "消费与清单",
+                    "collapsed": false,
+                    "items": [
+                      {
+                        "text": "消费与清单",
+                        "link": "/notes/30.生活/01.生活管理/03.消费与清单/"
+                      }
+                    ]
+                  },
+                  {
+                    "text": "旅行与经历",
+                    "collapsed": false,
+                    "items": [
+                      {
+                        "text": "旅行与经历",
+                        "link": "/notes/30.生活/01.生活管理/04.旅行与经历/"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "text": "网站",
+            "collapsed": false,
+            "items": [
+              {
+                "text": "网站",
+                "link": "/notes/40.网站/"
+              },
+              {
+                "text": "站点架构",
+                "collapsed": false,
+                "items": [
+                  {
+                    "text": "站点架构",
+                    "link": "/notes/40.网站/01.站点架构/"
+                  }
+                ]
+              },
+              {
+                "text": "部署发布",
+                "collapsed": false,
+                "items": [
+                  {
+                    "text": "部署发布",
+                    "link": "/notes/40.网站/02.部署发布/"
+                  }
+                ]
+              },
+              {
+                "text": "安全与权限",
+                "collapsed": false,
+                "items": [
+                  {
+                    "text": "安全与权限",
+                    "link": "/notes/40.网站/03.安全与权限/"
+                  }
+                ]
+              },
+              {
+                "text": "数据与备份",
+                "collapsed": false,
+                "items": [
+                  {
+                    "text": "数据与备份",
+                    "link": "/notes/40.网站/04.数据与备份/"
+                  }
+                ]
+              },
+              {
+                "text": "监控与恢复",
+                "collapsed": false,
+                "items": [
+                  {
+                    "text": "监控与恢复",
+                    "link": "/notes/40.网站/05.监控与恢复/"
+                  }
+                ]
+              },
+              {
+                "text": "Plume功能与插件",
+                "collapsed": false,
+                "items": [
+                  {
+                    "text": "Plume 功能与插件",
+                    "link": "/notes/40.网站/06.Plume功能与插件/"
+                  },
+                  {
+                    "text": "快速开始与总览",
+                    "link": "/notes/40.网站/06.Plume功能与插件/01.快速开始与总览.md"
+                  },
+                  {
+                    "text": "基础增强语法",
+                    "link": "/notes/40.网站/06.Plume功能与插件/02.基础增强语法.md"
+                  },
+                  {
+                    "text": "图表与可视化",
+                    "link": "/notes/40.网站/06.Plume功能与插件/03.图表与可视化.md"
+                  },
+                  {
+                    "text": "媒体与外部嵌入",
+                    "link": "/notes/40.网站/06.Plume功能与插件/04.媒体与外部嵌入.md"
+                  },
+                  {
+                    "text": "代码演示与 Playground",
+                    "link": "/notes/40.网站/06.Plume功能与插件/05.代码演示与Playground.md"
+                  },
+                  {
+                    "text": "站点功能与界面增强",
+                    "link": "/notes/40.网站/06.Plume功能与插件/06.站点功能与界面增强.md"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "text": "关于我",
+            "collapsed": false,
+            "items": [
+              {
+                "text": "关于我",
+                "link": "/notes/50.关于我/"
+              }
+            ]
+          },
+          {
+            "text": "8656",
+            "link": "/notes/865465156.md"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,11 +1,23 @@
 <template>
   <div class="container">
     <canvas ref="canvasRef"></canvas>
+    <nav class="home-top-menu" aria-label="Homepage quick navigation">
+      <VPLink
+        v-for="item in quickNavItems"
+        :key="item.text"
+        class="home-top-menu-link"
+        :href="item.link"
+        no-icon
+      >
+        <icon v-if="item.icon" :name="item.icon" />
+        <span>{{ item.text }}</span>
+      </VPLink>
+    </nav>
     <div class="head-social">
-      <a href="https://github.com/shenbudu" target="_blank" class="head-social-btn">
+      <a href="https://github.com/Self-Command" target="_blank" class="head-social-btn">
         <icon name="mdi:github" />
       </a>
-      <router-link to="/blog/" class="head-social-avatar"><img src="/avatar.jpg" alt="avatar"></router-link>
+      <router-link to="/blog/" class="head-social-avatar"><img src="/images/identity/avatar.jpg" alt="avatar"></router-link>
       <a href="mailto:by9700@qq.com" target="_blank" class="head-social-btn">
         <icon class="head-social-btn" name="ic:baseline-email"></icon>
       </a>
@@ -17,8 +29,8 @@
           <template #motto>
             <slot name="motto">
               <p class="about-me-card-title-normal">Motto</p>
-              <p class="about-me-card-text-big">须知少时凌云志</p>
-              <p class="about-me-card-text-big about-me-card-text-color">曾许人间第一流</p>
+              <p class="about-me-card-text-big">正心修身</p>
+              <p class="about-me-card-text-big about-me-card-text-color">克己复礼</p>
             </slot>
           </template>
         </AboutMeText>
@@ -32,9 +44,9 @@
           <template #motto>
             <slot name="motto">
               <p class="about-me-card-title-normal">In a word</p>
-              <p class="about-me-card-text-big about-me-card-text-soft">分布式存储<span style="color: #3a5ccc">记忆</span>
+              <p class="about-me-card-text-big about-me-card-text-soft">明理修身以<span style="color: #3a5ccc">正心</span>
               </p>
-              <p class="about-me-card-text-big">量子纠缠的<span style="color: #d53737">孤独</span></p>
+              <p class="about-me-card-text-big">慎独去欲能<span style="color: #d53737">克己</span></p>
             </slot>
           </template>
         </AboutMeText>
@@ -49,19 +61,19 @@
     <div  class="dock-container">
       <div  class="dock-item">
         <div  class="icon-wrapper"><a href="https://chat.deepseek.com" target="_blank"><img data-v-b839b569=""
-            src="/dock-img/deepseek-color.png" alt="Deepseek"
+            src="/images/integrations/ai-dock/deepseek.png" alt="Deepseek"
             class="dock-icon"
             style="transform: scale(1) translateY(0px); transition: transform 0.15s ease-out; z-index: 1;"></a><!----></div>
       </div>
       <div class="dock-item">
          <div  class="icon-wrapper"><a href="https://www.chatgpt.com" target="_blank"><img data-v-b839b569=""
-            src="/dock-img/chatgpt.png" alt="ChatGPT"
+            src="/images/integrations/ai-dock/chatgpt.png" alt="ChatGPT"
             class="dock-icon"
             style="transform: scale(1) translateY(0px); transition: transform 0.15s ease-out; z-index: 1;"></a><!----></div>
       </div>
       <div class="dock-item">
         <div  class="icon-wrapper"><a href="https://grok.com/" target="_blank"><img data-v-b839b569=""
-            src="/dock-img/grok.svg" alt="Grok"
+            src="/images/integrations/ai-dock/grok.svg" alt="Grok"
             class="dock-icon"
             style="transform: scale(1) translateY(0px); transition: transform 0.15s ease-out; z-index: 1;"></a><!----></div>
       </div>
@@ -74,24 +86,25 @@
       
       <div class="dock-item">
          <div  class="icon-wrapper"><a href="https://copilot.microsoft.com" target="_blank"><img data-v-b839b569=""
-            src="/dock-img/copilot-color.png" alt="New Bing"
+            src="/images/integrations/ai-dock/copilot.png" alt="New Bing"
             class="dock-icon"
             style="transform: scale(1) translateY(0px); transition: transform 0.15s ease-out; z-index: 1;"></a><!----></div>
       </div>
       <div class="dock-item">
          <div  class="icon-wrapper"><a href="https://gemini.google.com" target="_blank"><img data-v-b839b569=""
-            src="/dock-img/gemini-color.png" alt="Gemini"
+            src="/images/integrations/ai-dock/gemini.png" alt="Gemini"
             class="dock-icon"
             style="transform: scale(1) translateY(0px); transition: transform 0.15s ease-out; z-index: 1;"></a><!----></div>
       </div>
       <div class="dock-item">
          <div  class="icon-wrapper"><a href="https://chat.deepseek.com" target="_blank"><img data-v-b839b569=""
-            src="/dock-img/meta.png" alt="Meta"
+            src="/images/integrations/ai-dock/meta.png" alt="Meta"
             class="dock-icon"
             style="transform: scale(1) translateY(0px); transition: transform 0.15s ease-out; z-index: 1;"></a><!----></div>
       </div>
     </div>
   </div>
+
 
 </template>
 
@@ -102,8 +115,52 @@
   z-index: 1;
   width: 100%;
   height: 100%;
+  padding-top: 12px;
   overflow-x: hidden !important;
   overflow-y: hidden !important;
+}
+
+.home-top-menu {
+  display: none;
+  align-items: center;
+  gap: 10px;
+  width: 94%;
+  margin: 0 auto 16px;
+  padding: 10px;
+  overflow-x: auto;
+  border: 1px solid var(--main-card-border);
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.78);
+  backdrop-filter: blur(18px);
+  box-shadow: 0 8px 12px -4px var(--main-border-shadow);
+  scrollbar-width: none;
+}
+
+.home-top-menu::-webkit-scrollbar {
+  display: none;
+}
+
+.home-top-menu-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  flex-shrink: 0;
+  padding: 8px 12px;
+  border-radius: 999px;
+  white-space: nowrap;
+  color: var(--vp-c-text-1);
+  background: var(--home-action-bnt-bg);
+  transition: color 0.2s, background-color 0.2s, transform 0.2s;
+
+  &:hover {
+    color: var(--vp-c-brand-1);
+    background: var(--vp-c-bg-soft);
+    transform: translateY(-1px);
+  }
+}
+
+[data-theme="dark"] .home-top-menu {
+  background: rgba(27, 28, 32, 0.78);
 }
 
 canvas {
@@ -180,11 +237,18 @@ canvas {
 .grid-row-1 {
   grid-template-columns: 1fr;
 }
+
+@media screen and (max-width: 959px) {
+  .home-top-menu {
+    display: flex;
+  }
+}
 </style>
 
 
 <script setup lang="ts">
-import { ref, onMounted, onUnmounted } from 'vue'
+import { computed, ref, onMounted, onUnmounted } from 'vue'
+import { VPLink, useNavbarData } from 'vuepress-theme-plume/client'
 import AboutMeName from "./AboutMeName.vue";
 import AboutMeText from "./AboutMeText.vue";
 import AboutMeSkill from "./AboutMeSkill.vue";
@@ -198,6 +262,30 @@ interface Comet {
   progress: number
   speed: number
 }
+
+const navbarItems = useNavbarData()
+const quickNavItems = computed(() =>
+  navbarItems.value
+    .map((item: any) => {
+      if ('link' in item) {
+        return {
+          text: item.text,
+          link: item.link,
+          icon: item.icon,
+        }
+      }
+
+      const firstLinkItem = item.items?.find((child: any) => 'link' in child)
+      return firstLinkItem
+        ? {
+            text: item.text,
+            link: firstLinkItem.link,
+            icon: item.icon,
+          }
+        : null
+    })
+    .filter((item): item is { text: string; link: string; icon?: string } => item !== null),
+)
 
 const canvasRef = ref<HTMLCanvasElement | null>(null)
 const ctx = ref<CanvasRenderingContext2D | null>(null)

@@ -10,12 +10,16 @@
       "esbuild"
     ]
   },
-  "author": "shenbudu <2092596826@qq.com>",
+  "author": "self-command <by9700@qq.com>",
   "license": "MIT",
   "engines": {
     "node": "^20.6.0 || >=22.0.0"
   },
   "scripts": {
+    "cms:build": "vite build --config cms/web/vite.config.mjs",
+    "cms:dev:client": "vite --config cms/web/vite.config.mjs",
+    "cms:dev:server": "node cms/server/index.mjs",
+    "cms:start": "node cms/server/index.mjs",
     "docs:dev": "vuepress dev docs",
     "docs:dev-clean": "vuepress dev docs --clean-cache --clean-temp",
     "docs:build": "vuepress build docs --clean-cache --clean-temp",
@@ -23,18 +27,47 @@
     "vp-update": "pnpm dlx vp-update"
   },
   "devDependencies": {
+    "@iconify-json/logos": "^1.2.4",
     "@iconify-json/mdi": "^1.2.3",
-    "@vuepress/bundler-vite": "2.0.0-rc.22",
-    "@vuepress/cli": "2.0.0-rc.2",
+    "@iconify-json/simple-icons": "^1.2.37",
+    "@iconify-json/twemoji": "^1.2.2",
+    "@iconify/vue": "^5.0.0",
+    "@types/express": "^5.0.2",
+    "@vue/repl": "^4.7.2",
+    "@vuepress/bundler-vite": "2.0.0-rc.23",
+    "@vuepress/cli": "2.0.0-rc.23",
+    "@vuepress/shiki-twoslash": "2.0.0-rc.106",
+    "dashjs": "^5.0.3",
+    "echarts": "^5.6.0",
+    "express": "^5.1.0",
+    "hls.js": "^1.6.5",
     "http-server": "^14.1.1",
-    "sass-embedded": "^1.88.0",
+    "kotlin-playground": "^1.34.0",
+    "markmap-lib": "^0.18.12",
+    "markmap-toolbar": "^0.18.12",
+    "markmap-view": "^0.18.12",
+    "reveal.js": "^6.0.1",
+    "sandpack-vue3": "^3.1.12",
+    "sass-embedded": "^1.89.1",
     "typescript": "^5.8.3",
-    "vue": "^3.5.13",
-    "vuepress": "2.0.0-rc.22",
-    "vuepress-theme-plume": "1.0.0-rc.148",
-    "echarts": "^5.6.0"
+    "unplugin-icons": "^22.1.0",
+    "vite": "^8.0.10",
+    "vue": "^3.5.16",
+    "vuepress": "2.0.0-rc.23",
+    "vuepress-theme-plume": "1.0.0-rc.152"
   },
   "dependencies": {
-    "@iconify/json": "^2.2.338"
+    "@arco-design/web-vue": "^2.58.0",
+    "@element-plus/icons-vue": "^2.3.2",
+    "@iconify/json": "^2.2.346",
+    "artplayer": "^5.2.3",
+    "chart.js": "^4.4.9",
+    "element-plus": "^2.13.7",
+    "flowchart.ts": "^3.0.1",
+    "gray-matter": "^4.0.3",
+    "mermaid": "^11.6.0",
+    "multer": "^2.1.1",
+    "swiper": "^11.2.8",
+    "vditor": "^3.11.2"
   }
 }
